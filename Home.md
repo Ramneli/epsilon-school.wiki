@@ -29,6 +29,6 @@
 
 `Koosneb:`
 `Kasutajaliides`
-`Kasutaja backend`
+`Backend`
 `Andmebaas`
 `Server`
