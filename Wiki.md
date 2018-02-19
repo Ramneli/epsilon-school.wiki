@@ -28,6 +28,4 @@ Kasutaja saab:
 * Teavitamine kasutajate ebasobivast käitumisest.
 * Ülesannetele pildi lisamine.
 * Autor saab enda lisatud ülesandeid redigeerida.
-GITHUB: https://github.com/Ramneli/epsilon-school.git
-Joonis 1. Kujundus
 
