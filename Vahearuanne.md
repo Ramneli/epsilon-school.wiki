@@ -20,7 +20,6 @@
 * Kasutaja lisamine andmebaasi (30min; Koit, Jordan)
 * Aurelia suhtlus andmebaasiga (2h; Rasmus)
 * Ülesannete lisamine tabelisse (2-3h; Rasmus)
-**Selle aruande koostamine 1,5h.**
 
 ## Tekkinud probleemid
 Tekkisid küsimused Spring raamistiku _annotatsioonide_ kohta samuti _dependencyte_ kohta. Spring ei tahtnud alguses käima minna.
