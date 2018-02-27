@@ -28,3 +28,6 @@ Projekt on üldjoones hästi arenenud arvestades aega, mida kulutasime raamistik
 ## Lean põhimõtted
 1. Eliminate waste: kõik mida iteratsiooniks kirjas ei ole, seda ei ole vaja teha. Nii saab aega kulutada funktsionaalsusele, mis on tegelikult vajalik.
 2. Deliver fast: Kuni toode ei jõua kasutusse, ei ole see väärtuslik. Mida kiiremini saab toote tarbijani, seda varem saab tagasisidet ning selle alusel toodet parandada.
+3. Build quality in: Automatiseerida ja standardiseerida protsessid, mis on korratavad. Samuti protsessid, kus inimese poolt võvad vead kergesti tekkida.
+4. Create knowledge: Kõike õpitut tuleks tiimi sees jagada, et tiimi teadmised oleksid ajakohased ja terviklikud.
+5. Defer commitment: Kõik otsused peaks langetama viimasel hetkel. See tagab informatsiooni ajakohasuse ja kättesaadavuse, samuti viimasel hetkel tehtud otsused on paremad.
