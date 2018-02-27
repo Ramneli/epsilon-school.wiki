@@ -26,3 +26,5 @@ Tekkisid küsimused Spring raamistiku _annotatsioonide_ kohta samuti _dependency
 Projekt on üldjoones hästi arenenud arvestades aega, mida kulutasime raamistike töölesaamiseks.
 
 ## Lean põhimõtted
+1. Eliminate waste: kõik mida iteratsiooniks kirjas ei ole, seda ei ole vaja teha. Nii saab aega kulutada funktsionaalsusele, mis on tegelikult vajalik.
+2. Deliver fast: Kuni toode ei jõua kasutusse, ei ole see väärtuslik. Mida kiiremini saab toote tarbijani, seda varem saab tagasisidet ning selle alusel toodet parandada.
