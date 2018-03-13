@@ -20,7 +20,7 @@ Kasutaja:
 * Sisselogimine Google/Microsoft vmt liidese abil. (nt. Auth0)
 * Ülesannete ajalugu (saab vaadata tähtaja ületanud ülesandeid).
 * Ülesande tüübid (kodune ülesanne / kontrolltöö).
-* Aine tunni tüübid (harjutus / praktikum / loeng).
+* Aine tunni tüübid (harjutus / praktikum / loeng). <br>
 Kasutaja saab:
 * Lisada koduseid ülesandeid ja tööde tähtaegu ainult enda tunniplaanis olevatele ainetele.
 * Kasutaja ei näe ülesandeid, mida tal tunniplaani ei ole lisatud.
