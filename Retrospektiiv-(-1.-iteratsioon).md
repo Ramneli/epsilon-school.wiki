@@ -1,6 +1,6 @@
 ## Retrospektiiv
 ### Mis läks hästi?
-Saime MVP valmis, olime ise tehtud tööga rahul. Saime hakkama puhta koodiga, palju ei ole vaja refaktorerida.
+Saime MVP valmis, olime ise tehtud tööga rahul. Saime hakkama puhta koodiga, palju ei ole vaja refaktoreerida.
 
 ### Mis läks halvasti?
 Tuli teha teise tiimiliikme tööd. Ühte iteratsioonipunkti ei suutnud täita. Andmebaaside teoreetiline osa ei sobinud hästi praktilise realisatsiooniga, pidime ümber tegema.
