@@ -30,4 +30,4 @@ Kasutaja saab:
 * Teavitamine kasutajate ebasobivast käitumisest.
 * Ülesannetele pildi lisamine.
 * Autor saab enda lisatud ülesandeid redigeerida.
-
+* Stiili _bootstrap_
