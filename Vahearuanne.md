@@ -23,7 +23,7 @@
 
 ## Tekkinud probleemid
 Tekkisid küsimused Spring raamistiku _annotatsioonide_ kohta samuti _dependencyte_ kohta. Spring ei tahtnud alguses käima minna.
-Projekt on üldjoones hästi arenenud arvestades aega, mida kulutasime raamistike töölesaamiseks.
+Projekt on üldjoones hästi arenenud arvestades aega, mida kulutasime raamistike tööle saamiseks.
 
 ## Lean põhimõtted
 1. Eliminate waste: kõik mida iteratsiooniks kirjas ei ole, seda ei ole vaja teha. Nii saab aega kulutada funktsionaalsusele, mis on tegelikult vajalik.
