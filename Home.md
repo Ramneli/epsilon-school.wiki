@@ -1,1 +1,1 @@
-Welcome to the epsilon-school wiki!
+Welcome to the Epsilon-School wiki!
