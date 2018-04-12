@@ -31,3 +31,4 @@ Kasutaja saab:
 * Ülesannetele pildi lisamine.
 * Autor saab enda lisatud ülesandeid redigeerida.
 * Stiili _bootstrap_
+* EAP kalkulaator
