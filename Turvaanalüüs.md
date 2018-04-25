@@ -13,5 +13,5 @@ XSS injection on blokeeritud. Saates serverile mingi skripti sisalduva kodutöö
 
 ## Plaanis
 
-Kavatseme lisada tokenid POST requestidele kaasa, mis peaks eemaldama Postmaniga info sisestamise ohu.
-Lisame autentimise back-end poolele, et kasutajad saaks ainult enda identiteediga päringuid teha.
+* Kavatseme lisada tokenid POST requestidele kaasa, mis peaks eemaldama Postmaniga info sisestamise ohu.
+* Lisame autentimise back-end poolele, et kasutajad saaks ainult enda identiteediga päringuid teha.
