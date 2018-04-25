@@ -6,6 +6,8 @@ Kasutajad ei saa otseselt (kasutades veebilehte) teiste kasutajate informatsioon
 
 XSS injection on blokeeritud. Saates serverile mingi skripti sisalduva kodutöö või aine loetakse see lihtsalt tekstiks. Näide: 
 
+![JS injection](https://imgur.com/a/8a3xF9s.png)
+
 ## Plaanis
 
 Kavatseme lisada tokenid POST requestidele kaasa, mis peaks eemaldama Postmaniga info sisestamise ohu.
