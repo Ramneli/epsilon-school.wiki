@@ -6,7 +6,7 @@ Kasutajad ei saa otseselt (kasutades veebilehte) teiste kasutajate informatsioon
 
 XSS injection on blokeeritud. Saates serverile mingi skripti sisalduva kodutöö või aine loetakse see lihtsalt tekstiks. Näide: 
 
-![JS injection](i.imgur.com/NSM6xPp.png)
+![JS injection](http://i.imgur.com/NSM6xPp.png)
 
 ## Plaanis
 
