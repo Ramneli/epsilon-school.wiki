@@ -2,10 +2,10 @@
 
 URLi kaudu ei saa SQL injectionit teha, saadame andmeid JSONiga. Sisestades suvalise URLi laetakse HomeComponent, mis kuvab pealehe.
 
-@PostMapping("/save")
+`@PostMapping("/save")
 public void saveSettings(@RequestBody Settings settings) {
     this.settingsService.saveUserSettings(settings);
-}
+}`
 
 Kasutajad ei saa otseselt (kasutades veebilehte) teiste kasutajate informatsioonile ligi. Küll aga saab ligi kasutades Postmani ja teades teise kasutaja Google uid'd ning frontendi ja backendi vahel liikuvate JSONite väljasid.
 
