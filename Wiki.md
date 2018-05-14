@@ -28,7 +28,7 @@ Kasutaja saab:
 3. Iteratsioon
 * Teavitused ja oluline info (notification box).
 * Teavitamine kasutajate ebasobivast käitumisest.
-* Ülesannetele pildi lisamine.
+* Administraatori leht kasutajate ebasobiva käitumise raportite haldamiseks ja teavituste koostamiseks
 * Autor saab enda lisatud ülesandeid redigeerida.
 * Stiili _bootstrap_
 * EAP kalkulaator
