@@ -32,3 +32,5 @@ Kasutaja saab:
 * Autor saab enda lisatud ülesandeid redigeerida.
 * Stiili _bootstrap_
 * EAP kalkulaator
+* Kasutaja seaded
+* Ainete otsimine tunniplaani lisamiseks
